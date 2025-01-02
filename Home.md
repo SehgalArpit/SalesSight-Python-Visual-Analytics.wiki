@@ -89,7 +89,6 @@ This project can be expanded by:
 - **Pandas Documentation**: [https://pandas.pydata.org/pandas-docs/stable/](https://pandas.pydata.org/pandas-docs/stable/)
 - **Matplotlib Documentation**: [https://matplotlib.org/](https://matplotlib.org/)
 - **Seaborn Documentation**: [https://seaborn.pydata.org/](https://seaborn.pydata.org/)
-- Special thanks to **AnalytixLabs** for providing the dataset used in this project.
 
 ---
 
